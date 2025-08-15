@@ -1,0 +1,11 @@
+ script. js
+ document.addEventListener('DOMContentLoaded', () => {
+    const button = document.getElementById('changeTextBtn');
+    const message = document.getElementById('messageText');
+
+    button.addEventListener('click', () => {
+        message.textContent = "Hello from Nady! 
+        message.style.color = "#ff6f61";
+        message.style.fontWeight = "bold";
+    });
+});

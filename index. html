@@ -1,0 +1,39 @@
+.index. html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nady's CS50 Web Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Nady's Web Development Project</h1>
+        <p>Learning HTML, CSS, and JavaScript step by step!</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>HTML Example</h2>
+            <pre><code>
+&lt;h1&gt;Hello World&lt;/h1&gt;
+&lt;p&gt;This is my first HTML paragraph.&lt;/p&gt;
+            </code></pre>
+        </section>
+
+        <section>
+            <h2>JavaScript Example</h2>
+            <button id="changeTextBtn">Click Me, Nady!</button>
+            <p id="messageText">Hello! This message is for you </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Nady - Web Learning</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
